@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Levi Official - TopUp All Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <h1>Levi Official</h1>
+      <p class="tag">TopUp All Game • Otomatis kirim order ke Telegram</p>
+    </div>
+    <a class="tg" href="https://t.me/LeviOfficiall" target="_blank" rel="noopener">Chat via Telegram</a>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Pilih Game & Paket</h2>
+      <form id="orderForm">
+        <label for="game">Pilih Game</label>
+        <select id="game" required>
+          <option value="">-- Pilih Game --</option>
+          <option>Free Fire</option>
+          <option>Mobile Legends</option>
+          <option>PUBG Mobile</option>
+          <option>Genshin Impact</option>
+          <option>Valorant</option>
+          <option>Call of Duty Mobile</option>
+          <option>Roblox</option>
+          <option>Honkai Impact</option>
+          <option>Stumble Guys</option>
+          <option>Among Us</option>
+          <option>Apex Legends</option>
+          <option>Ragnarok</option>
+          <option>Growtopia</option>
+          <option>Free Fire MAX</option>
+          <option>Minecraft</option>
+          <option>League of Legends</option>
+          <option>Steam Wallet</option>
+        </select>
+
+        <label for="userid">ID / Nickname</label>
+        <input id="userid" placeholder="Masukkan ID atau nickname" required />
+
+        <label for="package">Pilih Paket</label>
+        <select id="package" required>
+          <option value="">-- Pilih Paket --</option>
+          <option value="10">Paket Kecil — Rp 5.000</option>
+          <option value="20">Paket Medium — Rp 15.000</option>
+          <option value="50">Paket Besar — Rp 50.000</option>
+          <option value="100">Paket Jumbo — Rp 100.000</option>
+        </select>
+
+        <label for="method">Metode Pembayaran</label>
+        <div class="methods">
+          <label class="method">
+            <input type="radio" name="method" value="DANA" checked /> DANA
+          </label>
+          <label class="method">
+            <input type="radio" name="method" value="GoPay" /> GoPay
+          </label>
+          <label class="method">
+            <input type="radio" name="method" value="QRIS" /> QRIS
+          </label>
+        </div>
+
+        <div class="note">Nomor pembayaran akan tampil setelah klik <strong>Pesan Sekarang</strong>. Sistem akan otomatis mengirim order ke Telegram.</div>
+        <button type="submit" class="btn primary">Pesan Sekarang</button>
+      </form>
+    </section>
+
+    <section class="how card">
+      <h3>Cara Order (Otomatis)</h3>
+      <ol>
+        <li>Pilih game, isi ID, dan paket.</li>
+        <li>Pilih metode bayar, klik <em>Pesan Sekarang</em>.</li>
+        <li>Sistem akan otomatis mengirim pesan order ke Telegram.</li>
+        <li>Setelah transfer, kirim bukti via Telegram untuk verifikasi.</li>
+      </ol>
+      <p class="small">Catatan: Untuk aktifnya otomatis, deploy ke Netlify dengan Netlify Function dan set environment variables sesuai README.</p>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button id="close" class="close" aria-label="Tutup">&times;</button>
+      <h4 id="mTitle">Detail Pembayaran</h4>
+      <div id="mBody"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2025 Levi Official — TopUp All Game</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
